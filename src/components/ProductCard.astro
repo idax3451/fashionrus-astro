@@ -1,0 +1,13 @@
+---
+const { data } = Astro.props;
+const imagePath = `https://kea-alt-del.dk/t7/images/webp/640/${data.id}.webp`;
+---
+
+<article>
+  <h1>Products</h1>
+  <h2>{data.productdisplayname}</h2>
+  <p>kr. {data.price},-</p>
+  <main>
+    <img src={imagePath} alt="product image" />
+  </main>
+</article>
